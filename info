@@ -2,26 +2,23 @@
 # формат: статус | название
 # статусы: undetected / questionable / detected
 
-questionable | rage tp (insta)
-undetected | rage tp (semirage)
-undetected | loop tp
-undetected | speed (kart nitro)
-undetected | fly
+questionable | loop tp
+questionable | speed 
+questionable | fly
 undetected | killaura
-undetected | engine boost (kart)
-undetected | spawn ramp
-undetected | vert nitro
+undetected | engine boost 
+questionable | vert nitro
 undetected | gyro lock
-undetected | click tp
-undetected | v2 tp tool
-undetected | save/tp pos
-undetected | tp to pumpkin
-undetected | tp to og money
+questionable | click tp
+questionable | v2 tp tool
+questionable | save/tp pos
+detected | tp to pumpkin
+questionable | tp to og money
 undetected | esp
-undetected | annoy all near
-undetected | chat spam
-undetected | chat auto-reply
-undetected | auto rice farm
+detected | annoy all near
+detected | chat spam
+questionable | chat auto-reply
+detected | auto rice farm
 questionable | auto eat
 undetected | auto worker
 undetected | bounty hunter
