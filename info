@@ -1,25 +1,10 @@
-# NHackWare — detection status (GRG)
-# формат: статус | название
-# статусы: undetected / questionable / detected
+# NWare — detection status (GRG)
 
-questionable | loop tp
-questionable | speed 
-questionable | fly
-undetected | killaura
-undetected | engine boost 
-questionable | vert nitro
-undetected | gyro lock
-questionable | click tp
-questionable | v2 tp tool
-questionable | save/tp pos
-detected | tp to pumpkin
-questionable | tp to og money
-undetected | esp
-detected | annoy all near
-detected | chat spam
-questionable | chat auto-reply
-detected | auto rice farm
-questionable | auto eat
-undetected | auto worker
-undetected | bounty hunter
-undetected | api
+undetected | aimbot
+undetected | silent aimbot
+undetected | ragebot
+undetected | antiaim
+undetected | all visuals
+questionable | speed
+questionable | autofarm wood
+questionable | no spread
